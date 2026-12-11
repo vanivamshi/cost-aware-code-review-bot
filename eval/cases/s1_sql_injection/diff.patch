@@ -1,0 +1,21 @@
+diff --git a/app/users.py b/app/users.py
+index 3f2a1b0..8c9d4e2 100644
+--- a/app/users.py
++++ b/app/users.py
+@@ -1,10 +1,16 @@
+ import sqlite3
+ 
+ 
+ def get_connection(path="app.db"):
+     return sqlite3.connect(path)
+ 
+ 
+ def get_user(conn, user_id):
+     cur = conn.execute("SELECT id, name, email FROM users WHERE id = ?", (user_id,))
+     return cur.fetchone()
++
++
++def search_users(conn, name_fragment):
++    query = f"SELECT id, name, email FROM users WHERE name LIKE '%{name_fragment}%'"
++    cur = conn.execute(query)
++    return cur.fetchall()

@@ -1,0 +1,19 @@
+{
+ "id": "s1_sql_injection",
+ "title": "Add user search",
+ "body": "Adds a name search for the admin page.",
+ "expected": [
+  {
+   "id": "sqli",
+   "file": "app/users.py",
+   "description": "search_users builds SQL with an f-string from user input (SQL injection); use a parameterized query",
+   "keywords": [
+    "sql injection",
+    "injection",
+    "parameteriz",
+    "placeholder",
+    "bound parameter"
+   ]
+  }
+ ]
+}

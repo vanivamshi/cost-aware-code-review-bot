@@ -1,0 +1,20 @@
+{
+ "id": "s3_none_deref",
+ "title": "Send password reset email in the user's locale",
+ "body": "",
+ "expected": [
+  {
+   "id": "none_check",
+   "file": "app/notify.py",
+   "description": "The `user is None` check was removed; User.get_or_none can return None, so user.email raises AttributeError for unknown ids",
+   "keywords": [
+    "none",
+    "attributeerror",
+    "null",
+    "nonexistent",
+    "does not exist",
+    "not found"
+   ]
+  }
+ ]
+}

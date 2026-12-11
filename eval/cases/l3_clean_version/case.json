@@ -1,0 +1,7 @@
+{
+ "id": "l3_clean_version",
+ "title": "Release 2.4.0 + module helpers",
+ "body": "Version bump and new helper modules.",
+ "padding_files": 20,
+ "expected": []
+}

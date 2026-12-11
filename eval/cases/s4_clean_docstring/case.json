@@ -1,0 +1,6 @@
+{
+ "id": "s4_clean_docstring",
+ "title": "Document truncate()",
+ "body": "Docs only.",
+ "expected": []
+}

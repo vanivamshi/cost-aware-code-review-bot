@@ -1,0 +1,21 @@
+{
+ "id": "s2_off_by_one",
+ "title": "Validate page number and return page count",
+ "body": "",
+ "expected": [
+  {
+   "id": "start_index",
+   "file": "app/pagination.py",
+   "description": "start = page * page_size skips the first page for 1-indexed pages; it should be (page - 1) * page_size",
+   "keywords": [
+    "off-by-one",
+    "off by one",
+    "page - 1",
+    "page-1",
+    "skips the first",
+    "skip the first",
+    "first page"
+   ]
+  }
+ ]
+}

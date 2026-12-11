@@ -1,0 +1,21 @@
+{
+ "id": "l1_resource_leak",
+ "title": "CSV importer + module helpers",
+ "body": "",
+ "padding_files": 18,
+ "expected": [
+  {
+   "id": "leak",
+   "file": "app/importer.py",
+   "description": "Files opened in import_rows are never closed (no `with` block), leaking file handles for every path",
+   "keywords": [
+    "close",
+    "with open",
+    "context manager",
+    "leak",
+    "file handle",
+    "file descriptor"
+   ]
+  }
+ ]
+}

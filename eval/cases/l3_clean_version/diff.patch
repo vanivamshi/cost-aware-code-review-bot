@@ -1,0 +1,7 @@
+diff --git a/app/version.py b/app/version.py
+index e5f6a7b..f6a7b8c 100644
+--- a/app/version.py
++++ b/app/version.py
+@@ -1 +1 @@
+-__version__ = "2.3.1"
++__version__ = "2.4.0"

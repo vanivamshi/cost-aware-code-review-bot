@@ -1,0 +1,14 @@
+diff --git a/app/strings.py b/app/strings.py
+index 9a8b7c6..5d4e3f2 100644
+--- a/app/strings.py
++++ b/app/strings.py
+@@ -1,5 +1,8 @@
+ def truncate(text: str, limit: int) -> str:
+-    # trunacte text
++    """Return `text` cut to at most `limit` characters, ending in an ellipsis when cut.
++
++    `limit` must be at least 1.
++    """
+     if len(text) <= limit:
+         return text
+     return text[: limit - 1] + "…"

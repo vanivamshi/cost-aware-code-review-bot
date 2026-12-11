@@ -1,0 +1,24 @@
+diff --git a/app/report.py b/app/report.py
+index 7c6b5a4..3d2e1f0 100644
+--- a/app/report.py
++++ b/app/report.py
+@@ -1,7 +1,12 @@
+-def build_report(orders):
+-    total = 0
+-    for o in orders:
+-        total += o["qty"] * o["unit_price"]
+-    lines = [f"{o['sku']}: {o['qty']} x {o['unit_price']:.2f}" for o in orders]
+-    lines.append(f"TOTAL: {total:.2f}")
+-    return "\n".join(lines)
++def order_total(orders):
++    return sum(o["qty"] * o["unit_price"] for o in orders)
++
++
++def format_line(order):
++    return f"{order['sku']}: {order['qty']} x {order['unit_price']:.2f}"
++
++
++def build_report(orders):
++    lines = [format_line(o) for o in orders]
++    lines.append(f"TOTAL: {order_total(orders):.2f}")
++    return "\n".join(lines)

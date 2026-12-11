@@ -1,0 +1,15 @@
+diff --git a/app/cart.py b/app/cart.py
+new file mode 100644
+index 0000000..d4e5f6a
+--- /dev/null
++++ b/app/cart.py
+@@ -0,0 +1,9 @@
++class Cart:
++    def __init__(self, items=[]):
++        self.items = items
++
++    def add(self, sku, qty=1):
++        self.items.append((sku, qty))
++
++    def count(self):
++        return sum(qty for _, qty in self.items)

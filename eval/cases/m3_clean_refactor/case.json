@@ -1,0 +1,7 @@
+{
+ "id": "m3_clean_refactor",
+ "title": "Split build_report into helpers",
+ "body": "Pure refactor, no behaviour change.",
+ "padding_files": 4,
+ "expected": []
+}

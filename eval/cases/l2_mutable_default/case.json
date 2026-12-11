@@ -1,0 +1,22 @@
+{
+ "id": "l2_mutable_default",
+ "title": "Shopping cart model + module helpers",
+ "body": "",
+ "padding_files": 18,
+ "expected": [
+  {
+   "id": "mutable_default",
+   "file": "app/cart.py",
+   "description": "Cart.__init__ uses a mutable default argument items=[], so every Cart created without items shares one list",
+   "keywords": [
+    "mutable default",
+    "default argument",
+    "shared between",
+    "shared across",
+    "items=none",
+    "=none",
+    "same list"
+   ]
+  }
+ ]
+}

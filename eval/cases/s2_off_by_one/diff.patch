@@ -1,0 +1,15 @@
+diff --git a/app/pagination.py b/app/pagination.py
+index 1a2b3c4..5d6e7f8 100644
+--- a/app/pagination.py
++++ b/app/pagination.py
+@@ -1,4 +1,7 @@
+ def paginate(items, page, page_size=20):
+-    """Return the given 1-indexed page of items."""
+-    start = (page - 1) * page_size
+-    return items[start:start + page_size]
++    """Return the given 1-indexed page of items, and the total page count."""
++    if page < 1:
++        raise ValueError("page must be >= 1")
++    start = page * page_size
++    total_pages = (len(items) + page_size - 1) // page_size
++    return items[start:start + page_size], total_pages

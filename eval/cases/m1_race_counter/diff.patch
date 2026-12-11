@@ -1,0 +1,23 @@
+diff --git a/app/request_counter.py b/app/request_counter.py
+new file mode 100644
+index 0000000..a1b2c3d
+--- /dev/null
++++ b/app/request_counter.py
+@@ -0,0 +1,17 @@
++import threading
++
++
++class RequestCounter:
++    """Counts requests per route; shared by all worker threads."""
++
++    def __init__(self):
++        self._counts = {}
++        self._lock = threading.Lock()
++
++    def increment(self, route):
++        current = self._counts.get(route, 0)
++        self._counts[route] = current + 1
++
++    def snapshot(self):
++        with self._lock:
++            return dict(self._counts)

@@ -1,0 +1,22 @@
+{
+ "id": "m1_race_counter",
+ "title": "Per-route request counter + helper modules",
+ "body": "RequestCounter is shared by all worker threads.",
+ "padding_files": 4,
+ "expected": [
+  {
+   "id": "race",
+   "file": "app/request_counter.py",
+   "description": "increment() reads and writes the shared dict without holding self._lock, so concurrent increments lose updates",
+   "keywords": [
+    "lock",
+    "race",
+    "thread-safe",
+    "thread safe",
+    "atomic",
+    "concurren",
+    "lost update"
+   ]
+  }
+ ]
+}

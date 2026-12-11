@@ -1,0 +1,13 @@
+diff --git a/app/webhooks/verify.py b/app/webhooks/verify.py
+new file mode 100644
+index 0000000..b2c3d4e
+--- /dev/null
++++ b/app/webhooks/verify.py
+@@ -0,0 +1,7 @@
++import hashlib
++import hmac
++
++
++def verify_signature(secret: bytes, body: bytes, header: str) -> bool:
++    expected = "sha256=" + hmac.new(secret, body, hashlib.sha256).hexdigest()
++    return expected == header

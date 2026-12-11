@@ -1,0 +1,9 @@
+.venv/
+.env
+data/
+reports/
+eval/results/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+routing.json

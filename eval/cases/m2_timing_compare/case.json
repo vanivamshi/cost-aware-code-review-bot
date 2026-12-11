@@ -1,0 +1,19 @@
+{
+ "id": "m2_timing_compare",
+ "title": "Verify incoming webhook signatures",
+ "body": "",
+ "padding_files": 5,
+ "expected": [
+  {
+   "id": "timing",
+   "file": "app/webhooks/verify.py",
+   "description": "Signature is compared with ==, which is not constant-time (timing attack); use hmac.compare_digest",
+   "keywords": [
+    "compare_digest",
+    "timing",
+    "constant-time",
+    "constant time"
+   ]
+  }
+ ]
+}

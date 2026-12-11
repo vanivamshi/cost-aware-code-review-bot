@@ -1,0 +1,15 @@
+diff --git a/app/notify.py b/app/notify.py
+index 0b1c2d3..4e5f6a7 100644
+--- a/app/notify.py
++++ b/app/notify.py
+@@ -1,10 +1,8 @@
+ from app.models import User
+ 
+ 
+ def send_password_reset(email_client, user_id):
+     user = User.get_or_none(id=user_id)
+-    if user is None:
+-        return False
+-    email_client.send(to=user.email, template="password_reset")
++    email_client.send(to=user.email, template="password_reset", locale=user.locale)
+     return True
